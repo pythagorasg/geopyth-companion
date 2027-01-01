@@ -1,0 +1,46 @@
+name: 🧪 Test report
+description: You tried a test version. What worked, and what didn't?
+labels: ["testing"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing! The list of things to try is in the [testing guide](https://github.com/pythagorasg/geopyth-companion/blob/main/docs/TESTING.md).
+        **Anyone can read this.** Cover player names and your balance in pictures, and don't post your whole Game.log.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: It is at the top right of the app.
+      placeholder: "1.1.0-test.4"
+    validations:
+      required: true
+  - type: textarea
+    id: worked
+    attributes:
+      label: What did you try, and what happened?
+      placeholder: |
+        4. ASOP: found 18 of my 21 ships, the three missing are...
+        8. Widget: works
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows version
+      options: [Windows 11, Windows 10]
+  - type: dropdown
+    id: window-mode
+    attributes:
+      label: Star Citizen window mode
+      options: [Borderless, Fullscreen, Windowed, Game wasn't running]
+  - type: input
+    id: resolution
+    attributes:
+      label: Screen resolution
+      placeholder: "2560×1440"
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: For a scan that missed a name, a full-size picture of that game screen helps most.

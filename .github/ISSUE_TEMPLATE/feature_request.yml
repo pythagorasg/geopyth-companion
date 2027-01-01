@@ -1,0 +1,23 @@
+name: 💡 Feature request
+description: Suggest an idea for GeoPyth Companion
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: Describe the feature and how you'd use it in the game.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: What problem does it solve for you?
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Anti-cheat safety
+      options:
+        - label: This idea doesn't need reading the game's memory or changing game files
+          required: true
