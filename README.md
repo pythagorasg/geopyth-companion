@@ -189,7 +189,7 @@ There are two versions. Both are free, and both keep your data when you change f
 
 **Test version**
 
-1. Download the Setup file under **Assets** and run it. It doesn't need administrator rights.
+1. Download the Setup file under **Assets** and run it. It doesn't need administrator rights. If an older copy is on your PC, it offers to remove it and asks if your history stays, then where to install.
 2. Start Star Citizen and press **F3**. The first time you open a page, it shows you how it works.
 3. Try the things in the [testing guide](docs/TESTING.md) and [tell us](https://github.com/pythagorasg/geopyth-companion/issues/new/choose) what happened.
 
@@ -303,7 +303,7 @@ In **My stuff**, click **Export backup**, copy the file to the other PC, and use
 <details>
 <summary><b>How do I uninstall it?</b></summary>
 
-Close it with ✕ and remove it in Windows **Settings → Apps**. If you used the zip, delete the folder you unzipped. To also remove your saved data, delete `%APPDATA%\GeoPyth Companion\`.
+Close it with ✕ and remove it in Windows **Settings → Apps**. It asks if your data stays. If you used the zip, delete the folder you unzipped. To also remove your saved data, delete `%APPDATA%\GeoPyth Companion\`.
 </details>
 
 ---

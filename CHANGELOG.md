@@ -2,7 +2,7 @@
 
 All notable changes to GeoPyth Companion are listed here.
 
-## [1.1.0-test.4] - 2027-01-02 (test version)
+## [1.1.0-test.5] - 2027-01-02 (test version)
 For testing. See the [testing guide](docs/TESTING.md). It becomes 1.1.0 when it has been tried in the game.
 ### Added
 - Live numbers from the game itself, through Star Citizen's official telemetry (Alpha 5.0 and later): balance, place, ship, quantum travel and tracked contract. Off until you turn it on. It only listens, and nothing leaves your computer
@@ -23,6 +23,8 @@ For testing. See the [testing guide](docs/TESTING.md). It becomes 1.1.0 when it 
 - Mining: a screen scanner reads the scanner number and names the ore, with a button or a hotkey. It uses an ordinary screenshot that never leaves your computer
 - A page for your phone or tablet on your home Wi-Fi: next stop, refinery clocks, shopping list and price search. Off until you turn it on, and only the link in the QR code opens it
 - Test versions tell you about newer test versions and install them with the same button. Finished versions only offer finished versions
+- The installer finds earlier copies, also ones you unzipped somewhere, and removes them if you agree. It asks whether your history and the rest of your data stay, and where to install. Updates from inside the app ask nothing and stay in the folder you chose
+- Uninstalling asks whether your data stays
 - An installer, and updates with one button: the app downloads the new version, checks it, installs it and opens again. Settings, history and builds stay
 - Help for all the new pages
 - Ship builder: change every part one by one on the page itself, with the same list as in Search

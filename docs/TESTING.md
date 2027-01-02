@@ -8,9 +8,12 @@ Thank you for trying a test version. It has a lot that version 1.0.3 doesn't, an
 
 1. Open the [Releases page](https://github.com/pythagorasg/geopyth-companion/releases) and find the newest version marked **Pre-release**.
 2. Under **Assets**, download `GeoPyth-Companion-Setup.exe`.
-3. If you have 1.0.3 from the zip, close it first. Your history, notes and builds are kept: the new version finds them by itself. Afterwards you can delete the old folder you unzipped.
-4. Run the file. It doesn't need administrator rights.
-5. Windows may say **"Windows protected your PC"**, because the app has no paid signature. Press **More info**, then **Run anyway**. Only do that for a file you got from this page.
+3. If GeoPyth Companion is open, close it. Then run the file. It doesn't need administrator rights.
+4. Windows may say **"Windows protected your PC"**, because the app has no paid signature. Press **More info**, then **Run anyway**. Only do that for a file you got from this page.
+5. Answer the questions:
+   - **Earlier copies.** If the app is already on your PC, installed or unzipped somewhere, you see where. Leave the tick and they are removed. Only the app's own files go; anything else you put in that folder stays.
+   - **Your history, notes, lists, builds and settings.** Choose **Keep them** to go on where you left off.
+   - **Where to install.** Leave it as it is, or press **Browse**. The app always gets a folder of its own.
 6. Look at the top right of the app: it shows the version you have.
 
 ## 2. Get the next version from inside the app
@@ -19,7 +22,7 @@ You only download it once. After that:
 
 1. When there is a newer test version, a bar appears at the top of the app. You can also look yourself: **Settings → Updates → Check now**.
 2. Press **Update now**. The app downloads the new version, compares it with the checksum GitHub gives, installs it and opens again.
-3. Your settings, history, notes and builds stay. Nothing is installed until you press the button.
+3. Your settings, history, notes and builds stay, and it stays in the folder you chose. Nothing is installed until you press the button.
 
 When the finished 1.1.0 comes out, the same button brings you to it.
 
@@ -40,7 +43,8 @@ Do as many as you like, in any order. For each one: did it do what the app said 
 | 9 | **Mining → Where is the number?**, draw a box around the scanner number, then **Scan now** | Read the number and name the ore |
 | 10 | **Settings → Live from the game** (Star Citizen 5.0 and later) | Show your balance, place and ship |
 | 11 | **Settings → Phone or tablet**, scan the QR code with a phone on the same Wi-Fi | Show your run, clocks and price search |
-| 12 | Press **✕ Clear** on a few pages | Empty what you chose, and keep what you saved |
+| 12 | Install it while an older copy is on the PC | Show where the old copy is, remove it, and keep your data |
+| 13 | Press **✕ Clear** on a few pages | Empty what you chose, and keep what you saved |
 
 The scans work best with the game in **Borderless** window mode.
 

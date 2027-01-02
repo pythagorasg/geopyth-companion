@@ -12,7 +12,7 @@ body:
     attributes:
       label: Version
       description: It is at the top right of the app.
-      placeholder: "1.1.0-test.4"
+      placeholder: "1.1.0-test.5"
     validations:
       required: true
   - type: textarea
